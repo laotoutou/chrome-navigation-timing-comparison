@@ -1,0 +1,20 @@
+:root { color-scheme: light; font: 1rem/1.55 system-ui, sans-serif; background: #f7f9fd; color: #19273b; }
+body { margin: 0; }
+main { max-width: 52rem; margin: auto; padding: 1.65rem max(1rem, 4vw); }
+h1 { font-size: clamp(1.55rem, 5vw, 2.45rem); line-height: 1.15; margin: 0; }
+a { color: #154777; }
+details { padding: .65rem .85rem; border: 1px solid #ccd8e8; border-radius: .55rem; background: white; }
+summary { font-weight: 650; cursor: pointer; }
+pre { overflow: auto; font-size: .9rem; }
+.inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 1rem; margin: 1rem 0 .7rem; }
+label { font-weight: 650; }
+textarea { display: block; width: 100%; box-sizing: border-box; margin: .35rem 0 0; padding: .55rem; border: 1px solid #8ca0bc; border-radius: .4rem; color: inherit; background: #fff; font: .87rem/1.5 ui-monospace, monospace; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+button { padding: .4rem .75rem; border: 1px solid #154777; border-radius: .38rem; color: #154777; background: white; font: inherit; cursor: pointer; }
+button[type="submit"] { color: white; background: #154777; }
+#notice { min-height: 1.55em; }
+table { border-collapse: collapse; width: 100%; background: white; font-variant-numeric: tabular-nums; }
+caption { text-align: left; font-weight: 650; }
+th, td { border-bottom: 1px solid #ccd8e8; padding: .45rem .35rem; text-align: right; overflow-wrap: anywhere; }
+th[scope="row"], thead th:first-child { text-align: left; }
+@media (max-width: 400px) { table { font-size: .82rem; } }

@@ -1,0 +1,26 @@
+<main>
+  <h1>Chrome navigation timing comparison</h1>
+  <p>Compare two Chrome runs of the same page. Keep cache settings and navigation type consistent, and repeat each run to account for timing variation.</p>
+  <details>
+    <summary>Capture a timing snapshot in Chrome</summary>
+    <p>After the page finishes loading, open its DevTools Console. Review and run this snippet to copy rounded timing values. It reads only the current navigation entry and leaves out the page URL, requests, and cookies.</p>
+    <pre id="collector"></pre>
+  </details>
+  <form id="comparison">
+    <div class="inputs">
+      <label for="baseline">Baseline snapshot<textarea id="baseline" rows="7" spellcheck="false" required></textarea></label>
+      <label for="candidate">Candidate snapshot<textarea id="candidate" rows="7" spellcheck="false" required></textarea></label>
+    </div>
+    <div class="actions">
+      <button type="submit">Compare snapshots</button>
+      <button type="button" id="example">Load example</button>
+    </div>
+  </form>
+  <p id="notice" role="status"></p>
+  <table id="result" hidden>
+    <caption>Navigation timings in milliseconds</caption>
+    <thead><tr><th scope="col">Metric</th><th scope="col">Baseline</th><th scope="col">Candidate</th><th scope="col">Change</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p>For a local-to-remote comparison, use the same test page in two Chrome desktops. The <a href="https://cloudbrowser.tv/virtual-browser">virtual browser guide</a> shows how to open a separate remote Chrome profile for the candidate run. Prepared on behalf of Cloudbrowser. The comparison runs in this tab.</p>
+</main>

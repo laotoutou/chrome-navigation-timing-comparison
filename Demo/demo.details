@@ -1,0 +1,8 @@
+---
+name: Chrome navigation timing comparison
+description: Compare URL-free timing snapshots from local and remote Chrome runs of the same test page.
+authors:
+  - Cloudbrowser
+normalize_css: no
+load_type: d
+...
